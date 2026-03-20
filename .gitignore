@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Models - ignore large weight files
+models/**/*.safetensors
+models/**/*.gib
+models/gemma-3*/
+
+# Huggingface cache
+.cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
